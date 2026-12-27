@@ -1,0 +1,10 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Défis 100</title>
+<meta name="claude:search" content="Jeu de mémoire et d'attention en 100 niveaux : suivre des poissons qui nagent puis toucher les bons. Le niveau 100 est verrouillé par un code. Aquarium, jeu de suivi d'objets.">
+<link rel="stylesheet" href="style.css"></head><body><main>
+<section id="home"><h1>Défis 100</h1><p>Choisis ton jeu.</p><p><button data-g="fish">🐟 Poissons</button> <button data-g="cups">🥤 Gobelets</button> <button data-g="cards">🃏 Cartes</button> <button data-g="lamps">💡 Lumières</button></p></section>
+<section id="menu" hidden><button id="home2">← Jeux</button><h1 id="title"></h1><p id="rule"></p><div id="grid"></div></section>
+<section id="lock" hidden><h1>Niveau 100</h1><p>Entre le code secret.</p><input id="code" autocomplete="off" aria-label="Code secret"><button class="go" id="open">Ouvrir le niveau</button> <button class="back">Retour</button><p id="err" role="status"></p></section>
+<section id="game" hidden><p id="info"></p><canvas id="c" width="360" height="440"></canvas><p id="msg" role="status"></p><button class="go" id="act" hidden></button> <button class="back">Niveaux</button></section>
+</main><script src="script.js"></script></body></html>
